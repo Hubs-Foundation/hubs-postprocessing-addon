@@ -9,7 +9,7 @@ https://github.com/hubs-foundation/hubs-postprocessing-addon/assets/837184/6c06f
 
 1. Install the node-module:
 
-```npm i https://github.com/Hubs-Foundation/hubs-postprocessing-addon.git```
+```npm i https://github.com/Hubs-Foundation/hubs-post-processing-addon.git```
 
 2. Add the add-on to your Hubs client add-ons configuration file.
 
