@@ -3,13 +3,13 @@ This add-on adds ThreeJs [post-processing](https://github.com/pmndrs/postprocess
 
 As of now add-ons are not yet part of the main Hubs branch, so you'll need to use the Hubs client [add-ons branch](https://github.com/Hubs-Foundation/hubs/tree/addons) and install this add-on on it.
 
-https://github.com/MozillaReality/hubs-postprocessing-addon/assets/837184/6c06f912-1be9-4d14-8e0a-67816257c993
+https://github.com/hubs-foundation/hubs-postprocessing-addon/assets/837184/6c06f912-1be9-4d14-8e0a-67816257c993
 
 ## Install
 
 1. Install the node-module:
 
-```npm i https://github.com/MozillaReality/hubs-post-processing-addon.git```
+```npm i https://github.com/Hubs-Foundation/hubs-postprocessing-addon.git```
 
 2. Add the add-on to your Hubs client add-ons configuration file.
 
@@ -28,7 +28,7 @@ https://github.com/MozillaReality/hubs-postprocessing-addon/assets/837184/6c06f9
 4. Enable the add-on in the room configuration.
 
 # Blender configuration
-To create Blender scenes with support for the post-processing effects included in this add-on you'll need to add some extra components to the [Hubs Blender Add-on](https://github.com/MozillaReality/hubs-blender-exporter).
+To create Blender scenes with support for the post-processing effects included in this add-on you'll need to add some extra components to the [Hubs Blender Add-on](https://github.com/Hubs-Foundation/hubs-blender-exporter).
 
 1. Checkout this project or download it as a zip file.
 2. In the Hubs Blender Add-On preferences add a new components directory that points to the `blender` directory of this repository.
